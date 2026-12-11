@@ -1,0 +1,8 @@
+alice,$2b$12$mzxt.jblqPAgS/1zfce7leq.IsYKvv50lpYyrVwbiQycze0rTElJC
+jenny,$2b$12$tmJlz4aSC/zkVFYHlU7pnupdd5z6nqnAHBlBF8i5Hs0WgBlXBZQXO
+jenny,$2b$12$wzs9sV9m8xDjsak.mEDGJeU8yB8gB7NTPDA7McY06DE4XZ05ItQne
+ben,$2b$12$OvaWNnfI4BzZ4RuD4YcnP.6hZH7If6bNr6rNb9Vf2MMWS1Dh8Csxy
+oliver,$2b$12$ARn3/h61FrTOKCHxgYvZruKQOPUDPgQZ3.dW6UZoOjKWDNAwKW0CK
+jane,$2b$12$N.dMDZnIDrZa4/ZnDLw3/e51Yx0PIZqH9xjiRS3R5rh0lgqPpnt3e
+toby,$2b$12$c/OyZJpyz3teXsorLcUNHeCgQ1tvCBOg/Puij7gVpfYr/jQftofJa
+mary,$2b$12$7XfSeyu.GJH/1ckmcJ1D8O652LtybJDucewCv9zphCAU9gN7VgXz.
