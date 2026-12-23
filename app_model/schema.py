@@ -1,7 +1,3 @@
-"""
-schema.py - Week 10: create the tables.
-"""
-
 
 def create_user_table(conn):
     """Create the users table if it is not there yet."""
@@ -14,4 +10,4 @@ def create_user_table(conn):
             role          TEXT DEFAULT 'user'
         )
     """)
-    conn.commit()
+    conn.commit() 

@@ -1,16 +1,7 @@
-"""
-users.py - Week 10: everything about users, now stored in the database.
-
-generate_hash and is_valid_hash are the Week 9 functions, unchanged.
-register_user and login_user keep the same shape: they return (True or False, message).
-"""
 
 import sqlite3
-
 import bcrypt
 
-
-# ---- passwords (Week 9) -----------------------------------------------------
 
 def generate_hash(password):
     """Turn a password into a bcrypt hash (returned as text)."""
@@ -25,7 +16,6 @@ def is_valid_hash(password, hashed):
     return bcrypt.checkpw(password.encode("utf-8"), hashed.encode("utf-8"))
 
 
-# ---- SQL: create, read, update, delete -------------------------------------
 
 def add_user(conn, username, password_hash, role="user"):
     """INSERT one user. Raises sqlite3.IntegrityError if the username is taken."""
@@ -65,7 +55,6 @@ def delete_user(conn, username):
     conn.commit()
 
 
-# ---- register and log in (Week 9, now using the database) --------------------
 
 def register_user(conn, username, password):
     """Add a new user. Returns (True or False, a message)."""
