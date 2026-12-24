@@ -9,7 +9,7 @@ This web app allows people who are scientific analytics, geogrphic enthusiasts o
 
 [Demo Video](https://link-to-video) 
 
-<img src="![Dashboard screenshot](assets/Dashboard_1.png)" width="800">
+<img src="pngs\Dashboard_1.png" width="800">
 
 </div>
 
@@ -65,7 +65,7 @@ API_KEY = "your-key-here"
 2. Open the **Data** page to explore, filter and chart the data.
 3. Add, edit or delete records.
 
-<img src="c:\Users\Wind\OneDrive\Pictures\Screenshots\login_page.png" alt="Login page" width="400"> 
+<img src="pngs\login_page.png" alt="Login page" width="400"> 
 
 ## Project Structure
 
@@ -105,6 +105,6 @@ Built for **CST1510**, Middlesex University.
 
 ## Acknowledgements
 
-- **Data:** [*name and link to the data source*](https://earthquake.usgs.gov/fdsnws/event/1/query)
+- **Data:** [https://earthquake.usgs.gov/fdsnws/event/1/query]
 - **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html),  [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/)
 - **Generative AI:** Grammarly and Gemini: used for correcting and formatting my draft paragraphs.
