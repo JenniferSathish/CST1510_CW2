@@ -7,7 +7,7 @@ This web app allows people who are scientific analytics, geogrphic enthusiasts o
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](pngs\CST1510CW2_DEMO.mp4) 
+[Demo Video](https://drive.google.com/file/d/1Wv3jgsAvMaKAeAoS7uIcck3rslbswZR-/view?usp=sharing) 
 
 <img src="pngs\Dashboard_1.png" width="800">
 
