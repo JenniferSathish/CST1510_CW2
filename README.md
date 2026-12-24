@@ -9,7 +9,7 @@ This web app allows people who are scientific analytics, geogrphic enthusiasts o
 
 [Demo Video](https://link-to-video) 
 
-<img src="assets/Dashboard_1.png" width="800">
+<img src="![Dashboard screenshot](assets/Dashboard_1.png)" width="800">
 
 </div>
 
