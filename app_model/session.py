@@ -1,6 +1,6 @@
 import streamlit as st
 
-
+#initializing, read, update, and enforce login state in st.session_state
 def init_session():
     """Make sure the three login values exist."""
     if "logged_in" not in st.session_state:

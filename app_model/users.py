@@ -2,7 +2,7 @@
 import sqlite3
 import bcrypt
 
-
+#generates salted bcrypt hashes and verify passwords against stored hashes
 def generate_hash(password):
     """Turn a password into a bcrypt hash (returned as text)."""
     byte_password = password.encode("utf-8")
@@ -10,7 +10,7 @@ def generate_hash(password):
     hashed = bcrypt.hashpw(byte_password, salt)
     return hashed.decode("utf-8")
 
-
+#validate inputs, insert new users, and check login credentials
 def is_valid_hash(password, hashed):
     """True if the password matches the stored hash."""
     return bcrypt.checkpw(password.encode("utf-8"), hashed.encode("utf-8"))

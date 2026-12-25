@@ -28,13 +28,13 @@ def count_records(conn):
     cur.execute(f"SELECT COUNT(*) FROM {TABLE}")
     return cur.fetchone()[0]
 
-
+##verify the requested column names against allowed table columns before building dynamic SQL
 def _check_column(conn, column):
     """A ? can protect a value but not a column NAME, so names are checked against the real list."""
     if column not in get_columns(conn):
         raise ValueError(f"Unknown column: {column}")
 
-
+#runs parameterized (?) INSERT, SELECT, UPDATE, and DELETE queries scoped by rowid where needed
 def search_records(conn, column, text):
     """Rows where a column contains some text."""
     _check_column(conn, column)
