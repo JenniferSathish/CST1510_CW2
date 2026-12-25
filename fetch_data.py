@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+#loads HTTP data libraries and define the USGS GeoJSON endpoint and query parameters.
 URL = "https://earthquake.usgs.gov/fdsnws/event/1/query"
 PARAMS = {"format": "geojson", "minmagnitude": 2.5, "limit": 500, "orderby": "time"}
 RECORDS_KEY = "features"          
@@ -22,7 +23,7 @@ MUST_HAVE = ["mag"]
 RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
 
 
-
+#requests earthquake data with error handling so network failures don't crash the script
 def get_data(url, params):
     """Ask the API for data. Returns the JSON reply, or None if something went wrong."""
     try:
@@ -34,6 +35,7 @@ def get_data(url, params):
         return None
 
 
+#flattens nested JSON, extract depth_km, format timestamps, drop missing magnitudes, and save DATA/raw.csv
 def make_table(data, records_key):
     """Turn the JSON reply into a pandas table."""
     records = data[records_key] if records_key else data
